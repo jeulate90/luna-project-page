@@ -1,0 +1,5 @@
+Before I place this bet slip, run the bankroll gate. Ask whether the money is survival liquidity or betting bankroll, assign a stake tier, identify chase language, and tell me if the final instruction is bet, wait, pass, or stop session.
+
+Slip: [PASTE SLIP]
+Stake: [AMOUNT]
+Bankroll context: [CONTEXT]

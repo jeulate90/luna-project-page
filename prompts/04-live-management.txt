@@ -1,0 +1,4 @@
+Manage this live bet slip using the original script only. Do not suggest new live bets. Tell me whether to hold, protect, or reassess. Separate uncomfortable from dying.
+
+Original slip: [PASTE SLIP]
+Current score/time/stats: [PASTE LIVE STATE]

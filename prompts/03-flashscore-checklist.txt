@@ -1,0 +1,4 @@
+Create a Flashscore research checklist for this match. Tell me exactly what to inspect in Summary, Standings, H2H, Last Matches, Home/Away, Odds, and Lineups. Then tell me which markets are still allowed and which are rejected.
+
+Match: [TEAM A vs TEAM B]
+Telegram angle: [PASTE ANGLE]

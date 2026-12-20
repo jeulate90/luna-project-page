@@ -1,0 +1,74 @@
+LUNA — THE NO-BET EDGE · LLM PROMPT PACK
+Copy one prompt, replace the [BRACKETS], paste into your LLM.
+18+ · Research and risk control only · No guaranteed wins
+
+================================================================
+PROMPT 1 — EXPLAIN THE TELEGRAM BLOCK
+================================================================
+
+I am in a sports betting research group. Explain this Telegram match block line by line. Tell me what is strong, what is only tracking, what is NO BET, and what should NOT be added to my bet slip. Do not promise profit. Focus on risk control.
+
+[PASTE TELEGRAM BLOCK]
+
+================================================================
+PROMPT 2 — BUILD THE CLEANEST BET SLIP
+================================================================
+
+Using this Telegram block and the Flashscore research below, build the cleanest possible football bet slip. Use 1-3 legs maximum. Show: one-sentence script, best clean slip, aggressive version, scorelines covered, scorelines killed, weakest leg, and final verdict PASS/WATCH/CLEAN/AGGRESSIVE/DO NOT CHASE.
+
+[PASTE TELEGRAM BLOCK]
+[PASTE FLASHSCORE NOTES]
+
+================================================================
+PROMPT 3 — FLASHSCORE CHECKLIST
+================================================================
+
+Create a Flashscore research checklist for this match. Tell me exactly what to inspect in Summary, Standings, H2H, Last Matches, Home/Away, Odds, and Lineups. Then tell me which markets are still allowed and which are rejected.
+
+Match: [TEAM A vs TEAM B]
+Telegram angle: [PASTE ANGLE]
+
+================================================================
+PROMPT 4 — LIVE MANAGEMENT
+================================================================
+
+Manage this live bet slip using the original script only. Do not suggest new live bets. Tell me whether to hold, protect, or reassess. Separate uncomfortable from dying.
+
+Original slip: [PASTE SLIP]
+Current score/time/stats: [PASTE LIVE STATE]
+
+================================================================
+PROMPT 5 — BANKROLL GATE
+================================================================
+
+Before I place this bet slip, run the bankroll gate. Ask whether the money is survival liquidity or betting bankroll, assign a stake tier, identify chase language, and tell me if the final instruction is bet, wait, pass, or stop session.
+
+Slip: [PASTE SLIP]
+Stake: [AMOUNT]
+Bankroll context: [CONTEXT]
+
+================================================================
+PROMPT 6 — FLASHSCORE + TELEGRAM ANALYSIS
+================================================================
+
+You are a betting risk controller. Do not hype the bet. Use the Telegram signal and Flashscore data below to decide whether this bet slip is PASS, WATCH, CLEAN, AGGRESSIVE, or DO NOT CHASE.
+
+Match:
+Competition and round:
+Telegram label and market:
+Telegram NO BET warnings:
+Flashscore H2H last 5-10:
+Recent form for Team A:
+Recent form for Team B:
+Home/away or neutral venue:
+Lineups/injuries if known:
+Odds and proposed bet slip:
+Stake size:
+
+Return: one-sentence script, best clean bet slip, scorelines covered, scorelines killed, weakest leg, first-half/timing trap check, same-dependency check, 2.00 greed check, bankroll warning, and final instruction.
+
+================================================================
+PROMPT 7 — PROFIT LADDER
+================================================================
+
+Review this bet slip for the profit ladder. Tell me if it is ladder-qualified or should be rejected. Check: clean script, same-dependency risk, first-half trap, forced 2.00 risk, player-prop fragility, bankroll state, stop point, and whether this is chasing. Return: LADDER-QUALIFIED / REDUCED ONLY / REJECTED.

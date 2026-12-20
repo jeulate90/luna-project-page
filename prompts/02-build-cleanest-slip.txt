@@ -1,0 +1,4 @@
+Using this Telegram block and the Flashscore research below, build the cleanest possible football bet slip. Use 1-3 legs maximum. Show: one-sentence script, best clean slip, aggressive version, scorelines covered, scorelines killed, weakest leg, and final verdict PASS/WATCH/CLEAN/AGGRESSIVE/DO NOT CHASE.
+
+[PASTE TELEGRAM BLOCK]
+[PASTE FLASHSCORE NOTES]

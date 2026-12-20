@@ -8,6 +8,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-Join_Luna-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/elite_sports_better)
 [![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/KERTwmJF)
 [![Luna](https://img.shields.io/badge/Luna-nordvaekst.net%2Fluna-FFD23F?style=for-the-badge)](https://www.nordvaekst.net/luna/)
+[![Prompts](https://img.shields.io/badge/Prompts-Copy_%26_Paste-2EE6A8?style=for-the-badge)](prompts/README.md)
 [![Support](https://img.shields.io/badge/Support-Revolut-FF6B35?style=for-the-badge)](https://revolut.me/eulate90)
 
 ---
@@ -427,7 +428,13 @@ If H2H shows 3-2 and 2-2 games but today is a quarterfinal, still respect the kn
 
 Use an LLM as a **risk controller**, not a hype machine.
 
+> 📋 **Grab these prompts fast:** every prompt below has a **📋 Tap to copy** link that opens it as plain text — select all, copy, paste into your LLM, replace the `[BRACKETS]`.
+> 🧾 All 7 in one place: **[Prompt pack](https://github.com/jeulate90/luna-project-page/tree/main/prompts)** · 📦 **[Copy all 7 at once](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/all-prompts.txt)**
+> 📱 Reading the PDF on paper or another screen? Scan the QR code in the **📋 Prompt pack — grab & copy** section at the end of this guide.
+
 ### Prompt 1 — Explain the Telegram block
+
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/01-explain-telegram-block.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/01-explain-telegram-block.txt)
 
 ```text
 I am in a sports betting research group. Explain this Telegram match block line by line. Tell me what is strong, what is only tracking, what is NO BET, and what should NOT be added to my bet slip. Do not promise profit. Focus on risk control.
@@ -436,6 +443,8 @@ I am in a sports betting research group. Explain this Telegram match block line 
 ```
 
 ### Prompt 2 — Build the cleanest bet slip
+
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/02-build-cleanest-slip.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/02-build-cleanest-slip.txt)
 
 ```text
 Using this Telegram block and the Flashscore research below, build the cleanest possible football bet slip. Use 1-3 legs maximum. Show: one-sentence script, best clean slip, aggressive version, scorelines covered, scorelines killed, weakest leg, and final verdict PASS/WATCH/CLEAN/AGGRESSIVE/DO NOT CHASE.
@@ -446,6 +455,8 @@ Using this Telegram block and the Flashscore research below, build the cleanest 
 
 ### Prompt 3 — Flashscore checklist
 
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/03-flashscore-checklist.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/03-flashscore-checklist.txt)
+
 ```text
 Create a Flashscore research checklist for this match. Tell me exactly what to inspect in Summary, Standings, H2H, Last Matches, Home/Away, Odds, and Lineups. Then tell me which markets are still allowed and which are rejected.
 
@@ -454,6 +465,8 @@ Telegram angle: [PASTE ANGLE]
 ```
 
 ### Prompt 4 — Live management
+
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/04-live-management.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/04-live-management.txt)
 
 ```text
 Manage this live bet slip using the original script only. Do not suggest new live bets. Tell me whether to hold, protect, or reassess. Separate uncomfortable from dying.
@@ -464,6 +477,8 @@ Current score/time/stats: [PASTE LIVE STATE]
 
 ### Prompt 5 — Bankroll gate
 
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/05-bankroll-gate.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/05-bankroll-gate.txt)
+
 ```text
 Before I place this bet slip, run the bankroll gate. Ask whether the money is survival liquidity or betting bankroll, assign a stake tier, identify chase language, and tell me if the final instruction is bet, wait, pass, or stop session.
 
@@ -473,6 +488,8 @@ Bankroll context: [CONTEXT]
 ```
 
 ### Prompt 6 — Flashscore + Telegram analysis
+
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/06-flashscore-telegram-analysis.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/06-flashscore-telegram-analysis.txt)
 
 ```text
 You are a betting risk controller. Do not hype the bet. Use the Telegram signal and Flashscore data below to decide whether this bet slip is PASS, WATCH, CLEAN, AGGRESSIVE, or DO NOT CHASE.
@@ -592,6 +609,8 @@ The ladder is successful only if money leaves the risk zone.
 
 ### 🤖 LLM prompt — profit ladder
 
+📋 **[Tap to copy this prompt](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/07-profit-ladder.txt)** · [View](https://github.com/jeulate90/luna-project-page/blob/main/prompts/07-profit-ladder.txt)
+
 ```text
 Review this bet slip for the profit ladder. Tell me if it is ladder-qualified or should be rejected. Check: clean script, same-dependency risk, first-half trap, forced 2.00 risk, player-prop fragility, bankroll state, stop point, and whether this is chasing. Return: LADDER-QUALIFIED / REDUCED ONLY / REJECTED.
 ```
@@ -660,6 +679,29 @@ Review this bet slip for the profit ladder. Tell me if it is ladder-qualified or
 
 ---
 
+---
+
+## 📋 Prompt pack — grab & copy
+
+No typing, no hunting. Tap a **Copy** link (they work in the PDF too), select all, paste into your LLM, replace the `[BRACKETS]`.
+
+| # | Prompt | Copy |
+|---|---|---|
+| 1 | Prompt 1 — Explain the Telegram block | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/01-explain-telegram-block.txt)** |
+| 2 | Prompt 2 — Build the cleanest bet slip | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/02-build-cleanest-slip.txt)** |
+| 3 | Prompt 3 — Flashscore checklist | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/03-flashscore-checklist.txt)** |
+| 4 | Prompt 4 — Live management | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/04-live-management.txt)** |
+| 5 | Prompt 5 — Bankroll gate | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/05-bankroll-gate.txt)** |
+| 6 | Prompt 6 — Flashscore + Telegram analysis | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/06-flashscore-telegram-analysis.txt)** |
+| 7 | Prompt 7 — Profit ladder | 📋 **[Copy](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/07-profit-ladder.txt)** |
+| 📦 | **All 7 prompts in one file** | 📋 **[Copy all](https://raw.githubusercontent.com/jeulate90/luna-project-page/main/prompts/all-prompts.txt)** |
+
+📱 **On paper or another screen?** Scan to open the prompt pack on your phone:
+
+![📱 Scan to open the Luna prompt pack](assets/prompts-qr.svg)
+
+🧾 Full index with when-to-use notes: **[github.com/jeulate90/luna-project-page/tree/main/prompts](https://github.com/jeulate90/luna-project-page/tree/main/prompts)**
+
 ## 🌙 Closing note
 
 The group is valuable only if members use it with discipline.
@@ -673,6 +715,7 @@ The feed can find angles. The playbook protects the bankroll.
 
 - 📲 Telegram: https://t.me/elite_sports_better
 - 💬 Discord: https://discord.gg/KERTwmJF
+- 📋 Prompts: https://github.com/jeulate90/luna-project-page/tree/main/prompts
 - 🌐 Luna: https://www.nordvaekst.net/luna/
 - ❤️ Support: https://revolut.me/eulate90
 

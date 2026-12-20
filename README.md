@@ -8,6 +8,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/KERTwmJF)
 [![Guide](https://img.shields.io/badge/Guide-The_No--Bet_Edge-FFD23F?style=for-the-badge)](LUNA_GUIDE.md)
 [![Luna](https://img.shields.io/badge/Luna-nordvaekst.net%2Fluna-111111?style=for-the-badge)](https://www.nordvaekst.net/luna/)
+[![Prompts](https://img.shields.io/badge/Prompts-Copy_%26_Paste-2EE6A8?style=for-the-badge)](prompts/README.md)
 [![Support](https://img.shields.io/badge/Support-Revolut-FF6B35?style=for-the-badge)](https://revolut.me/eulate90)
 
 > **Luna is a research assistant, not a magic tipster.**
@@ -31,6 +32,7 @@
 | 📲 **[Telegram](https://t.me/elite_sports_better)** | Daily Luna alerts, goal-market research ideas, no-bet notices. |
 | 💬 **[Discord](https://discord.gg/KERTwmJF)** | Discussion, questions, match talk, community channels. |
 | 📖 **[The No-Bet Edge guide](LUNA_GUIDE.md)** | The free Luna academy: how to read the scans, verify matches, build or reject a slip. |
+| 📋 **[Prompt pack](prompts/README.md)** | 7 copy-and-paste LLM prompts: tap, copy, replace the brackets, stress-test your slip. |
 | 🌐 **[nordvaekst.net/luna](https://www.nordvaekst.net/luna/)** | The public Luna landing page. |
 | ❤️ **[Support Luna](https://revolut.me/eulate90)** | Optional Revolut donation (`@eulate90`) keeps the bot, server and guide improving. |
 
@@ -57,7 +59,7 @@ Some days Luna surfaces potential slip angles. Other days she sends a **no-bet n
 
 ## 📖 The guide: The No-Bet Edge
 
-**[Read the Luna guide →](LUNA_GUIDE.md)** · 📄 **[Download the PDF](LUNA_GUIDE.pdf)** — pin-ready for Telegram and Discord.
+**[Read the Luna guide →](LUNA_GUIDE.md)** · 📄 **[Download the PDF](LUNA_GUIDE.pdf)** — pin-ready for Telegram and Discord · 📋 **[Copy the prompts](prompts/README.md)** — tap, copy, paste into your LLM.
 
 The free companion guide is Luna's academy. It covers:
 
@@ -65,7 +67,7 @@ The free companion guide is Luna's academy. It covers:
 - 🏷️ The label legend and colour coding
 - 🔎 The Flashscore / head-to-head verification loop
 - 🧾 How to build a slip — or reject it
-- 🤖 An LLM prompt pack to stress-test your slip
+- 🤖 A [copy-and-paste LLM prompt pack](prompts/README.md) to stress-test your slip
 - 🛡️ Approval gate, risk rules and the profit ladder
 - 📅 The daily workflow, glossary and master rules
 

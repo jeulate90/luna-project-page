@@ -1,0 +1,1 @@
+Review this bet slip for the profit ladder. Tell me if it is ladder-qualified or should be rejected. Check: clean script, same-dependency risk, first-half trap, forced 2.00 risk, player-prop fragility, bankroll state, stop point, and whether this is chasing. Return: LADDER-QUALIFIED / REDUCED ONLY / REJECTED.
