@@ -107,6 +107,10 @@ The emoji is a reading aid, **not a guarantee**.
 
 The first report part gives the scan summary and a short best goal slip. The key lesson is discipline: only two main-slip ideas cleared, and Luna explicitly refused to force a third pick.
 
+![Placeholder image — best goal slip example, new slip format coming](assets/slip-placeholder-best-goal.svg)
+
+> 🖼️ **Placeholder image.** The slip format is being redesigned — this picture will be replaced with a real slip screenshot when the new format lands.
+
 - ✅ Belgium to score
 - ✅ Switzerland vs Colombia — First Half Over 0.5
 - 🚫 **No third pick cleared**
@@ -282,11 +286,15 @@ The best goal slip is a shortlist, **not a command**.
 > A good slip follows **one match script**: team pressure, goal floor, ceiling cap, or live momentum.  
 > A bad slip adds random legs only to make the odds look nicer.
 
+> 🖼️ The slip pictures in this section are **placeholders** while the slip format is redesigned. Real slip screenshots will replace them when the new format lands — the legs and lessons below stay the same.
+
 ### 🇨🇦🇲🇦 Slip A — Canada vs Morocco: controlled qualification script
 
 - Morocco team total Over 0.5
 - Morocco to qualify
 - Match Under 3.5
+
+![Placeholder image — Slip A Canada vs Morocco, new slip format coming](assets/slip-placeholder-slip-a.svg)
 
 **Why it is trimmed:** one team pressure + qualification route + total cap.  
 **Risk note:** qualification and team goal are related — acceptable only when the script is Morocco control.
@@ -299,6 +307,8 @@ The best goal slip is a shortlist, **not a command**.
 - Luis Díaz 1+ shot on target
 - Match Under 3.5
 
+![Placeholder image — Slip B Colombia vs Ghana, new slip format coming](assets/slip-placeholder-slip-b.svg)
+
 **Why it teaches:** legs follow the same Colombia-pressure script and cap the ceiling. The player SOT is the aggressive layer, not the clean core.
 
 ### 🔴 Live momentum — Spain vs Austria
@@ -309,6 +319,8 @@ A live slip must still follow the original match script. It should not become a 
 - Match Over 1.5 confirmed by game state
 - Mikel Oyarzabal 1+ shot on target
 - Lamine Yamal 1+ shot on target
+
+![Placeholder image — live slip Spain vs Austria, new slip format coming](assets/slip-placeholder-live.svg)
 
 > 🎯 Player SOT belongs only when match tempo and player roles are visible.  
 > 🧊 Live management means hold, protect, or reassess the original script — not invent new bets.
