@@ -57,7 +57,7 @@ Some days Luna surfaces potential slip angles. Other days she sends a **no-bet n
 
 ## 📖 The guide: The No-Bet Edge
 
-**[Read the Luna guide →](LUNA_GUIDE.md)**
+**[Read the Luna guide →](LUNA_GUIDE.md)** · 📄 **[Download the PDF](LUNA_GUIDE.pdf)** — pin-ready for Telegram and Discord.
 
 The free companion guide is Luna's academy. It covers:
 
