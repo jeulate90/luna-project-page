@@ -1,5 +1,8 @@
 Repo description:
-Luna is a football goals research bot that helps Telegram users find goal-friendly games and review Over 1.5 / Over 2.5 goal-market context responsibly.
+Luna 🌙⚽ Free football-goals research in Telegram: six goal markets, no-bet discipline, and The No-Bet Edge guide. 18+, no guaranteed wins.
+
+Website:
+https://www.nordvaekst.net/luna/
 
 Suggested GitHub topics:
 football
@@ -12,3 +15,5 @@ betting-research
 responsible-betting
 flashscore
 over-25-goals
+btts
+luna
