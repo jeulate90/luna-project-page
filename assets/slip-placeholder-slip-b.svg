@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="388" viewBox="0 0 900 388" role="img" aria-label="Placeholder image for SLIP B — COLOMBIA vs GHANA">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="432" viewBox="0 0 900 432" role="img" aria-label="Placeholder image for SLIP B — COLOMBIA vs GHANA">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1026"/><stop offset="1" stop-color="#16204A"/>
     </linearGradient>
   </defs>
-  <rect width="900" height="388" rx="28" fill="url(#bg)"/>
-  <rect x="14" y="14" width="872" height="360" rx="20" fill="none" stroke="#FFD23F" stroke-width="3" stroke-dasharray="12 9"/>
+  <rect width="900" height="432" rx="28" fill="url(#bg)"/>
+  <rect x="14" y="14" width="872" height="404" rx="20" fill="none" stroke="#FFD23F" stroke-width="3" stroke-dasharray="12 9"/>
   <circle cx="72" cy="66" r="26" fill="#FFD23F"/>
   <circle cx="84" cy="58" r="22" fill="#101736"/>
   <text x="118" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">SLIP B — COLOMBIA vs GHANA</text>
@@ -13,5 +13,5 @@
   <rect x="48" y="118" width="804" height="40" rx="20" fill="#FFD23F"/>
   <text x="450" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#101736">PLACEHOLDER IMAGE — NEW SLIP FORMAT COMING</text>
   <circle cx="72" cy="189" r="9" fill="none" stroke="#FFD23F" stroke-width="3"/><path d="M67 189 l4 4 l7 -8" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/><text x="96" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#E8ECF5">Match Over 0.5</text><circle cx="72" cy="233" r="9" fill="none" stroke="#FFD23F" stroke-width="3"/><path d="M67 233 l4 4 l7 -8" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/><text x="96" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#E8ECF5">Colombia to qualify</text><circle cx="72" cy="277" r="9" fill="none" stroke="#FFD23F" stroke-width="3"/><path d="M67 277 l4 4 l7 -8" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/><text x="96" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#E8ECF5">Colombia team total Over 0.5</text><circle cx="72" cy="321" r="9" fill="none" stroke="#FFD23F" stroke-width="3"/><path d="M67 321 l4 4 l7 -8" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/><text x="96" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#E8ECF5">Luis Diaz 1+ shot on target</text><circle cx="72" cy="365" r="9" fill="none" stroke="#FFD23F" stroke-width="3"/><path d="M67 365 l4 4 l7 -8" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/><text x="96" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#E8ECF5">Match Under 3.5</text>
-  <text x="48" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#8B97B8">Research example only. Not a command to bet. 18+</text>
+  <text x="48" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#8B97B8">Research example only. Not a command to bet. 18+</text>
 </svg>
